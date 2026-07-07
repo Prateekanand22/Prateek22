@@ -1,2 +1,11 @@
-# Prateek22
-# Hey there, I'm Prateek Anand 👋 **Prod &amp; Industrial engineering Student** 📊 Passionate about Data Analytics, Engineering, and AI 🌱 Currently  building real world data projects.  🚀 Skills # Languages -SQL , Python # Databases -Microsoft SQL Server  #other Tools -GitHub ,Notion , (draw.io)    # 📌 Projects  Designed a modern SQL Data Warehouse  
+
+# Hey there, I'm Prateek Anand 👋 
+
+**Prod &amp; Industrial engineering Student** 
+📊 Passionate about Data Analytics, Engineering, and AI 
+🌱 Currently  building real world data projects.  
+
+🚀 Skills # Languages -SQL , Python # Databases -Microsoft SQL Server  
+#other Tools -GitHub ,Notion , (draw.io) 
+
+# 📌 Projects  Designed a modern SQL Data Warehouse  
